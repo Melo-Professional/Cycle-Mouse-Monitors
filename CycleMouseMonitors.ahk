@@ -3,14 +3,14 @@
 /************************************************************************
  * @description Cycle mouse across multiple displays.
  * @author Melo (melo@meloprofessional.com)
- * @date 2026/10/02
+ * @date 2026/12/30
  * @releasedate 2022/03/14
- * @version 2.0.1.1
+ * @version 2.0.1.2
  ***********************************************************************/
 
 AppName := "Cycle Mouse Monitors"
 ;@Ahk2Exe-Let U_AppName = %A_PriorLine%
-AppVersion := "2.0.1.1"
+AppVersion := "2.0.1.2"
 ;@Ahk2Exe-Let U_Version = %A_PriorLine%
 AppDescription := "Cycle mouse across multiple displays."
 ;@endregion
